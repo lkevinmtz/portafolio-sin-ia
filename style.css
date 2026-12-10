@@ -91,6 +91,11 @@ section[id] {
     border-radius: 10px;
     border: 1px solid rgb(80, 80, 80);
     margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.pic:hover {
+    transform: scale(1.05);
 }
 
 #formacion {
@@ -167,6 +172,11 @@ section[id] {
     height: 160px;
     object-fit: cover;
     border-radius: 8px;
+    transition: 0.3s;
+}
+
+.item-linea img:hover {
+    transform: scale(1.05);
 }
 
 .tarjeta-cuerpo {
