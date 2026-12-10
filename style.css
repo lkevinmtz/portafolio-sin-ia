@@ -1,0 +1,270 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #333333;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 10px;
+    font-size: 1rem;
+}
+
+header nav a:hover {
+    color: #999999;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px 40px;
+}
+
+section[id] {
+    scroll-margin-top: 75px;
+}
+
+#presentacion {
+    min-height: calc(100vh - 60px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 0;
+    border-bottom: 1px solid #222222;
+}
+
+.presentacion-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.perfil-texto {
+    flex: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #aaaaaa;
+    margin-bottom: 8px;
+}
+
+#presentacion h1 {
+    margin: 0 0 6px;
+    font-size: 2.5rem;
+    line-height: 1.15;
+}
+
+#presentacion h3 {
+    margin: 0 0 20px;
+    font-weight: normal;
+    color: #cccccc;
+    font-size: 1.25rem;
+}
+
+#presentacion p {
+    color: #dddddd;
+    margin: 0 0 14px;
+}
+
+.imgs {
+    flex-shrink: 0;
+}
+
+.pic {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #333333;
+    display: block;
+}
+
+.formacion {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #222222;
+}
+
+.formacion h2 {
+    margin: 0 0 12px;
+    font-size: 1.4rem;
+}
+
+.formacion ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #dddddd;
+}
+
+.formacion li {
+    margin-bottom: 6px;
+}
+
+#conocimientos,
+#proyectos {
+    padding: 56px 0 20px;
+}
+
+.seccion-titulo {
+    margin: 0 0 28px;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.tarjeta {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-cuerpo {
+    padding: 20px 22px;
+}
+
+.tarjeta-cuerpo h2 {
+    margin: 0 0 10px;
+    font-size: 1.3rem;
+}
+
+.tarjeta-cuerpo p {
+    margin: 0 0 12px;
+    color: #dddddd;
+}
+
+.tarjeta-cuerpo ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #dddddd;
+}
+
+.tarjeta-cuerpo li {
+    margin-bottom: 5px;
+}
+
+footer {
+    border-top: 1px solid #222222;
+    padding: 24px 20px;
+    text-align: center;
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0 0 10px;
+}
+
+footer nav {
+    gap: 20px;
+}
+
+footer nav a {
+    color: #aaaaaa;
+    text-decoration: none;
+}
+
+footer nav a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 10px 12px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    header nav a {
+        padding: 6px 8px;
+        font-size: 0.95rem;
+    }
+
+    main {
+        padding: 80px 16px 32px;
+    }
+
+    #presentacion {
+        min-height: auto;
+        padding: 20px 0 32px;
+    }
+
+    .presentacion-contenido {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+    #presentacion h1 {
+        font-size: 1.9rem;
+    }
+
+    .pic {
+        width: 200px;
+        height: 200px;
+        margin: 0 auto;
+    }
+
+    .tarjetas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion-titulo {
+        font-size: 1.65rem;
+    }
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Martínez | Portafolio</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#presentacion">Sobre mí</a>
+            <a href="#conocimientos">Preparación</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="presentacion">
+            <div class="presentacion-contenido">
+                <div class="imgs">
+                    <img class="pic" id="pic1" src="img/perfil.png" alt="Kevin Alexis Martínez Cruz">
+                </div>
+
+                <div class="perfil-texto">
+                    <span class="etiqueta">Sobre mí</span>
+                    <h1>Kevin Alexis Martínez Cruz</h1>
+                    <h3>Pasante en Ingeniería Informática</h3>
+                    <p>
+                        Estudiante de Ingeniería Informática con conocimientos en desarrollo de software,
+                        bases de datos, redes y administración de servidores. He participado en el desarrollo
+                        de aplicaciones web, sistemas de gestión y configuración de infraestructura tecnológica.
+                    </p>
+                    <p>
+                        Mi principal interés es la administración de servidores y servicios de red, así como
+                        el desarrollo de soluciones que integren diferentes tecnologías. Busco incorporarme
+                        al ámbito profesional para aplicar y ampliar mis conocimientos.
+                    </p>
+                </div>
+            </div>
+
+            <div class="formacion">
+                <h2>Formación</h2>
+                <ul>
+                    <li>Ingeniería Informática — Instituto Tecnológico Superior de Rioverde (ITSRV)</li>
+                    <li>Administración de sistemas operativos Linux</li>
+                    <li>Desarrollo de aplicaciones web</li>
+                    <li>Administración de bases de datos</li>
+                    <li>Diseño, configuración y administración de redes</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="conocimientos">
+            <h1 class="seccion-titulo">Conocimientos técnicos</h1>
+
+            <div class="tarjetas-grid">
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                        alt="Desarrollo de software" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Desarrollo de software</h2>
+                        <p>
+                            Aplicaciones web frontend y backend, integración de APIs y conexión con bases de datos
+                            relacionales.
+                        </p>
+                        <ul>
+                            <li>HTML, CSS, JavaScript y Angular</li>
+                            <li>PHP, Python y APIs con Flask</li>
+                            <li>Sistemas CRUD, interfaces y despliegue</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80"
+                        alt="Diseño y configuración de redes" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Diseño y configuración de redes</h2>
+                        <p>
+                            Redes cableadas e inalámbricas con experiencia práctica en equipos Cisco y comunicación
+                            entre dispositivos.
+                        </p>
+                        <ul>
+                            <li>Diseño LAN, IPv4/IPv6 y subneteo</li>
+                            <li>Routers, switches, puntos de acceso y VLAN</li>
+                            <li>Enrutamiento: RIPv2, OSPF y EIGRP</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80"
+                        alt="Administración de servidores" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Administración de servidores</h2>
+                        <p>
+                            Instalación y gestión de servidores Linux, servicios de red, alojamiento web y acceso
+                            remoto.
+                        </p>
+                        <ul>
+                            <li>Debian, Ubuntu Server, Red Hat y Rocky Linux</li>
+                            <li>Apache, DNS, VPN, NAT y correo local</li>
+                            <li>Cloudflare Tunnel y administración por SSH</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=800&q=80"
+                        alt="Bases de datos" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Bases de datos</h2>
+                        <p>
+                            Diseño, implementación y administración de bases de datos relacionales con mecanismos de
+                            replicación.
+                        </p>
+                        <ul>
+                            <li>MySQL: tablas, relaciones y consultas SQL</li>
+                            <li>Procedimientos, disparadores y funciones</li>
+                            <li>Operaciones CRUD, integración web y replicación</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <h1 class="seccion-titulo">Proyectos</h1>
+
+            <div class="tarjetas-grid proyectos-grid">
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&q=80"
+                        alt="Sistema de tickets de soporte técnico" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Sistema de tickets de soporte técnico</h2>
+                        <p>
+                            Plataforma centralizada para el Centro de Cómputo del ITSRV que sustituye el registro
+                            físico de incidencias mediante tres roles: Administrador, Trabajador y Solicitante.
+                        </p>
+                        <p>
+                            <strong>Aportación:</strong> Diseño de la base de datos, estructura del flujo de
+                            información y gestión de usuarios y roles en equipo.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+                        alt="Base de datos distribuida" loading="lazy">
+                    <div class="tarjeta-cuerpo">
+                        <h2>Base de datos distribuida</h2>
+                        <p>
+                            Implementación de una base de datos para recursos humanos distribuida entre varios
+                            equipos en red local mediante replicación de MySQL.
+                        </p>
+                        <p>
+                            <strong>Alcance:</strong> Configuración de servidores, comunicación entre nodos,
+                            verificación de replicación, servidor web y servicio DNS.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <p>Kevin Alexis Martínez Cruz</p>
+        <nav>
+            <a href="https://github.com/lkevinmtz" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.instagram.com/lkevinmtz09" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
