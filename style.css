@@ -39,6 +39,80 @@ header nav a:hover {
     color: rgb(150, 150, 150);
 }
 
+#btn-tema {
+    position: absolute;
+    right: 20px;
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+#btn-tema:hover {
+    color: rgb(150, 150, 150);
+}
+
+body.claro {
+    background-color: rgb(240, 240, 240);
+    color: rgb(20, 20, 20);
+}
+
+body.claro header {
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(200, 200, 200);
+}
+
+body.claro header nav a,
+body.claro #btn-tema {
+    color: rgb(20, 20, 20);
+}
+
+body.claro header nav a:hover,
+body.claro #btn-tema:hover {
+    color: rgb(100, 100, 100);
+}
+
+body.claro .etiqueta {
+    color: rgb(100, 100, 100);
+}
+
+body.claro #presentacion h3 {
+    color: rgb(70, 70, 70);
+}
+
+body.claro #presentacion p,
+body.claro #formacion ul,
+body.claro .tarjeta-cuerpo p,
+body.claro .tarjeta-cuerpo ul {
+    color: rgb(50, 50, 50);
+}
+
+body.claro #presentacion,
+body.claro #formacion,
+body.claro .item-linea {
+    border-bottom: 1px solid rgb(200, 200, 200);
+}
+
+body.claro .pic {
+    border: 1px solid rgb(180, 180, 180);
+}
+
+body.claro footer {
+    background-color: rgb(255, 255, 255);
+    border-top: 1px solid rgb(200, 200, 200);
+    color: rgb(90, 90, 90);
+}
+
+body.claro footer nav a {
+    color: rgb(70, 70, 70);
+}
+
+body.claro footer nav a:hover {
+    color: rgb(0, 0, 0);
+}
+
 main {
     max-width: 1000px;
     margin: 0 auto;

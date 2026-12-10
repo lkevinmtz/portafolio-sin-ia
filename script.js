@@ -53,3 +53,13 @@ function animar() {
 }
 
 animar();
+
+const btnTema = document.getElementById('btn-tema');
+const iconoTema = btnTema.querySelector('i');
+
+btnTema.addEventListener('click', () => {
+    document.body.classList.toggle('claro');
+    const esClaro = document.body.classList.contains('claro');
+    iconoTema.className = esClaro ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+    material.color.setHex(esClaro ? 0x222222 : 0xdddddd);
+});
