@@ -98,20 +98,41 @@ section[id] {
     border-bottom: 1px solid rgb(50, 50, 50);
 }
 
+.formacion-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.formacion-texto {
+    flex: 1;
+}
+
 #formacion h2 {
-    max-width: 700px;
-    margin: 0 auto 15px auto;
+    margin: 0 0 15px 0;
 }
 
 #formacion ul {
     padding-left: 20px;
-    margin: 0 auto;
-    max-width: 700px;
+    margin: 0;
     color: rgb(220, 220, 220);
 }
 
 #formacion li {
     margin-bottom: 6px;
+}
+
+#modelo-3d {
+    width: 240px;
+    height: 260px;
+    cursor: grab;
+}
+
+#modelo-3d:active {
+    cursor: grabbing;
 }
 
 #conocimientos,
@@ -204,6 +225,10 @@ footer nav a:hover {
     .pic {
         width: 180px;
         height: 180px;
+    }
+
+    .formacion-contenido {
+        flex-direction: column;
     }
 
     .item-linea,
